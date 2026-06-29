@@ -19,7 +19,9 @@ function tokenizar() {
         return response.json();
     })
     .then(data => {
-        lblResultado.textContent = `Palabras encontradas: ${data.contador}\nListado de palabras: ${data.listadoPalabras.join(', ')}`;
+        lblResultado.innerHTML = `<p>Palabras encontradas: ${data.contador}</p>
+        <p>Listado de palabras: ${data.listadoPalabras.join(', ')}</p>`;
+        //lblResultado.textContent = `Palabras encontradas: ${data.contador}\nListado de palabras: ${data.listadoPalabras.join(', ')}`;
     })
     .catch(error => {
         console.error("Hubo un problema con la petición:", error);
@@ -93,8 +95,8 @@ function stemming(){
         return response.json();
     })
     .then(data => {
-        lblResultado.textContent = `Listado de raíces: ${data.listadoRaices.join(', ')}`;
-        lblResultado.textContent += `Mensaje final: ${data.mensaje_final}`;
+        lblResultado.innerHTML = `<p>Listado de raíces: ${data.listadoRaices.join(', ')}</p>`;
+        lblResultado.innerHTML += `<p>Mensaje final: ${data.mensaje_final}</p>`;
     })
     .catch(error => {
         console.error("Hubo un problema con la petición:", error);

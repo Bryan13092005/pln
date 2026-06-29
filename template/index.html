@@ -3,20 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style src="../static/index.css"></style>
+    <title>Procesamiento de Lenguaje Natural</title>
+    <link rel="stylesheet" href="../static/index.css">
 </head>
 <body>
-    <h1>Bienvenido a mi aplicación Flask</h1>
-    <h3>APLICACIÓN BASICA PLN</h3>
-    <span>Ingresar texto</span>
-    <input type="text" id="inputText" placeholder="Escribe algo...">
-    <button tabindex="button" onclick="tokenizar()">Tokenizar</button>
-    <button tabindex="button" onclick="normalizar()">Normalizar</button>
-    <button tabindex="button" onclick="lematizar()">Lematizar</button>
-    <button tabindex="button" onclick="stemming()">Stemming</button>
-    <span>Resultado:</span>
-    <div id="resultado"></div>
+    <main class="app-shell">
+        <section class="card">
+            <div class="hero">
+                <p class="eyebrow">PLN • Herramientas de texto</p>
+                <h1>Procesamiento de lenguaje natural</h1>
+                <p class="subtitle">Analiza, normaliza y transforma texto con operaciones básicas de NLP.</p>
+            </div>
+
+            <label class="field-label" for="inputText">Ingrese el texto</label>
+            <input type="text" id="inputText" placeholder="Escribe algo...">
+
+            <div class="buttons">
+                <button onclick="tokenizar()">Tokenizar</button>
+                <button onclick="normalizar()">Normalizar</button>
+                <button onclick="lematizar()">Lematizar</button>
+                <button onclick="stemming()">Stemming</button>
+            </div>
+
+            <div class="result-box">
+                <span class="result-label">Resultado</span>
+                <div id="resultado">Esperando análisis...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../static/index.js"></script>
 </body>
-<script src="../static/index.js"></script>
 </html>

@@ -173,7 +173,19 @@ def normalizar():
     "FAO": "Organización de las Naciones Unidas para la Alimentación y la Agricultura",
     "UNHCR": "Alto Comisionado de las Naciones Unidas para los Refugiados",
     "UNDP": "Programa de las Naciones Unidas para el Desarrollo",
-    "UNFPA": "Fondo de Población de las Naciones Unidas"
+    "UNFPA": "Fondo de Población de las Naciones Unidas",
+
+    # --- Otros términos y siglas comunes de tecnologia---
+    "API": "Interfaz de Programación de Aplicaciones",
+    "HTTP": "Protocolo de Transferencia de Hipertexto",
+    "HTTPS": "Protocolo Seguro de Transferencia de Hipertexto",
+    "URL": "Localizador Uniforme de Recursos",
+    "IP": "Protocolo de Internet",
+    "DNS": "Sistema de Nombres de Dominio",
+    "JSON": "Notación de Objetos de JavaScript",
+    "XML": "Lenguaje de Marcado Extensible",
+    "IA": "Inteligencia Artificial",
+
     }
      # 1. Inicializamos 'resultado' con el texto original
     resultado = texto
