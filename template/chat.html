@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Asistente Virtual PLN</title>
+
+<link rel="stylesheet" href="../static/chat.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <div class="header">
+        🤖 Asistente Virtual PLN
+    </div>
+
+    <div id="chat" class="chat">
+
+        <div class="bot mensaje">
+            ¡Hola! Soy tu asistente virtual.
+            <br>
+            <br>Puedo ayudarte con:
+
+<br>• Tokenizar texto
+<br>• Normalizar texto
+<br>• Lematizar texto
+<br>• Steamming texto
+
+<br>
+<br>Solo escribe por ejemplo:
+
+<br>1. Tokeniza como estas hoy?
+
+<br>2. Normaliza La EPN usa una API
+
+<br>3. Lematiza Los estudiantes estaban corriendo
+
+<br>4. Stemming Corriendo rápidamente
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="mensaje"
+            placeholder="Escribe un mensaje..."
+            autocomplete="off"
+        >
+
+        <button onclick="enviarMensaje()">
+            Enviar
+        </button>
+
+    </div>
+
+</div>
+
+<script src="../static/chat.js"></script>
+
+</body>
+</html>

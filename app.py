@@ -208,8 +208,6 @@ def normalizar():
 
     return jsonify(respuesta)
 
-
-
 @app.route('/lematizar', methods=['POST'])
 def lematizar():
 
